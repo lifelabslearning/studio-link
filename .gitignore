@@ -1,0 +1,7 @@
+# Setup files hold client names: never in any repo.
+*.llsetup.json
+.DS_Store
+.env
+.env.*
+CLAUDE.local.md
+.claude/settings.local.json
